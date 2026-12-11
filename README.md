@@ -1,5 +1,5 @@
 # Автоматизация тестирования REST API: Яндекс.Самокат
-[![CI](https://github.com/demyusia/samokat-api-tests/actions/workflows/ci.yml/badge.svg)](https://github.com/demyusia/samokat-api-tests/actions/workflows/ci.yml)
+[![CI](https://github.com/demyusia/samokat-api-tests/actions/workflows/ci.yml/badge.svg)](https://github.com/demyusia/samokat-api-tests/actions/workflows/ci.yml) [![Allure Report](https://img.shields.io/badge/Allure%20Report-View-brightgreen)](https://demyusia.github.io/samokat-api-tests/)
 
 Репозиторий содержит фреймворк для автоматизированного тестирования бэкенд-сервисов и REST API эндпоинтов учебного приложения **Яндекс.Самокат**.
 
